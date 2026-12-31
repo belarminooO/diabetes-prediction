@@ -87,8 +87,8 @@ The primary goal of this project is to compare classification models on unbalanc
 | Model | Accuracy | Precision | Recall | F1 | AUC |
 | --- | --- | --- | --- | --- | --- |
 | Logistic Regression | 0.73 | 0.59 | **0.80** | **0.68** | **0.83** |
-| Random Forest | 0.72 | 0.57 | 0.78 | 0.66 | 0.82 |
-| K-Nearest Neighbours | 0.70 | 0.55 | 0.75 | 0.64 | 0.80 |
+| Random Forest | 0.71 | 0.57 | 0.75 | 0.65 | 0.82 |
+| K-Nearest Neighbours (k = 11) | 0.70 | 0.55 | 0.75 | 0.64 | 0.80 |
 
 <div align="center">
   <table>
