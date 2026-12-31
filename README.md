@@ -59,9 +59,6 @@ The project was developed from scratch in **2025** for the *Machine Learning (Ap
   <em>Distribution of the eight features</em>
 </div>
 
-> [!NOTE]
-> The notebook is written in Portuguese. This is an academic exercise and not a medical tool.
-
 ### Built With
 
 * ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
