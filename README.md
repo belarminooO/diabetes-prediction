@@ -1,0 +1,192 @@
+<a id="readme-top"></a>
+
+<!-- PROJECT HEADER -->
+<div align="center">
+  <h3 align="center">Diabetes Prediction</h3>
+
+  <p align="center">
+    Compares three classifiers on the Pima Indians diabetes dataset, with a focus on finding positive cases
+    <br />
+    <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/belarminooO/TP1_AA/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/belarminooO/TP1_AA/issues">Request Feature</a>
+  </p>
+</div>
+
+<!-- TABLE OF CONTENTS -->
+<details>
+  <summary>Table of Contents</summary>
+  <ol>
+    <li>
+      <a href="#about-the-project">About The Project</a>
+      <ul>
+        <li><a href="#built-with">Built With</a></li>
+        <li><a href="#features--key-highlights">Features & Key Highlights</a></li>
+      </ul>
+    </li>
+    <li><a href="#methodology">Methodology</a></li>
+    <li><a href="#lessons-learned">Lessons Learned</a></li>
+    <li>
+      <a href="#getting-started">Getting Started</a>
+      <ul>
+        <li><a href="#prerequisites">Prerequisites</a></li>
+        <li><a href="#installation--running-locally">Installation & Running Locally</a></li>
+      </ul>
+    </li>
+    <li><a href="#usage">Usage</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#acknowledgments">Acknowledgments</a></li>
+  </ol>
+</details>
+
+---
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
+<div align="center">
+  <img src="preview/features.png" alt="Distribution of the eight features" width="800">
+  <br>
+  <em>Distribution of the eight features</em>
+</div>
+
+This repository contains **Diabetes Prediction**, an academic project developed from scratch in **2025** for the *Machine Learning (Aprendizagem Automática)* course at **[ISEL (Instituto Superior de Engenharia de Lisboa)](https://www.isel.pt/)**, in collaboration with **Miguel Ferreira**.
+
+The primary goal of this project is to compare classification models on unbalanced medical data and to choose the decision threshold with care, because missing a positive case is worse than a false alarm.
+
+> [!NOTE]
+> The notebook is written in Portuguese. This is an academic exercise and not a medical tool.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+### Built With
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+### Features & Key Highlights
+
+**Three Models:** Logistic Regression, Random Forest and K-Nearest Neighbours.
+
+**Threshold Tuning:** the threshold is chosen for each model instead of using the default 0.5.
+
+**Results on the test set:**
+
+| Model | Accuracy | Precision | Recall | F1 | AUC |
+| --- | --- | --- | --- | --- | --- |
+| Logistic Regression | 0.73 | 0.59 | **0.80** | **0.68** | **0.83** |
+| Random Forest | 0.72 | 0.57 | 0.78 | 0.66 | 0.82 |
+| K-Nearest Neighbours | 0.70 | 0.55 | 0.75 | 0.64 | 0.80 |
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="preview/logistic-regression.png" alt="Logistic Regression" width="240"><br><em>Logistic Regression</em></td>
+      <td align="center"><img src="preview/random-forest.png" alt="Random Forest" width="240"><br><em>Random Forest</em></td>
+      <td align="center"><img src="preview/roc-random-forest.png" alt="Random Forest ROC curve" width="240"><br><em>Random Forest ROC curve</em></td>
+    </tr>
+  </table>
+</div>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- METHODOLOGY -->
+## Methodology
+
+```mermaid
+flowchart LR
+    D[768 patients, 8 features] --> S[Stratified split 2/3 and 1/3]
+    S --> P[Preparation]
+    P --> A[Logistic Regression]
+    P --> B[Random Forest]
+    P --> C[KNN]
+    A & B & C --> T[Choose the threshold] --> E[Compare the metrics]
+```
+
+The dataset has 500 negative and 268 positive cases, so the split keeps the same proportion in both sets.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- LESSONS LEARNED -->
+## Lessons Learned
+
+* **Accuracy is not enough:** always predicting "no diabetes" would already be right in 65% of the cases.
+* **The threshold is a decision:** it defines the balance between recall and precision.
+* **Simple models can win:** Logistic Regression was the best model here.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- GETTING STARTED -->
+## Getting Started
+
+### Prerequisites
+
+* Python 3.10 or later
+* Jupyter Notebook
+
+### Installation & Running Locally
+
+1. Clone the repository
+   ```bash
+   git clone https://github.com/belarminooO/TP1_AA.git
+   cd TP1_AA
+   ```
+2. Install the packages
+   ```bash
+   pip install notebook numpy matplotlib scikit-learn
+   ```
+3. Open the notebook
+   ```bash
+   jupyter notebook TP1.ipynb
+   ```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- USAGE -->
+## Usage
+
+Run all the cells of `TP1.ipynb`. The dataset is in `pimaDiabetes.p`, so nothing else needs to be downloaded.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- CONTACT -->
+## Contact
+
+Belarmino Sacate - [LinkedIn Profile](https://www.linkedin.com/in/belarmino-sacate-1b830037b/) - [GitHub Profile](https://github.com/belarminooO)
+
+Project Link: [https://github.com/belarminooO/TP1_AA](https://github.com/belarminooO/TP1_AA)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* [ISEL (Instituto Superior de Engenharia de Lisboa)](https://www.isel.pt/)
+* Professor G. Marques
+* [scikit-learn](https://scikit-learn.org/)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
