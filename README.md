@@ -10,9 +10,9 @@
     <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/belarminooO/TP1_AA/issues">Report Bug</a>
+    <a href="https://github.com/belarminooO/diabetes-prediction/issues">Report Bug</a>
     ·
-    <a href="https://github.com/belarminooO/TP1_AA/issues">Request Feature</a>
+    <a href="https://github.com/belarminooO/diabetes-prediction/issues">Request Feature</a>
   </p>
 </div>
 
@@ -146,8 +146,8 @@ The dataset has 500 negative and 268 positive cases, so the split keeps the same
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/belarminooO/TP1_AA.git
-   cd TP1_AA
+   git clone https://github.com/belarminooO/diabetes-prediction.git
+   cd diabetes-prediction
    ```
 2. Install the packages
    ```bash
@@ -176,7 +176,7 @@ Run all the cells of `TP1.ipynb`. The dataset is in `pimaDiabetes.p`, so nothing
 
 Belarmino Sacate - [LinkedIn Profile](https://www.linkedin.com/in/belarmino-sacate-1b830037b/) - [GitHub Profile](https://github.com/belarminooO)
 
-Project Link: [https://github.com/belarminooO/TP1_AA](https://github.com/belarminooO/TP1_AA)
+Project Link: [https://github.com/belarminooO/diabetes-prediction](https://github.com/belarminooO/diabetes-prediction)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
